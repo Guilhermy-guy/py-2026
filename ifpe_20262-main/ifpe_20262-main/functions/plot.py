@@ -8,7 +8,7 @@ def plot_history(ticker:str) -> Figure:
 
   fig = px.line(
       df,
-      x = 'Date'
+      x = 'Date',
       y = 'Close'
   )
 
