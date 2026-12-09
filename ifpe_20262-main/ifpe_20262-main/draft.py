@@ -1,10 +1,9 @@
-import plotly.express as px
+import plotly.graph_objects as go
 from functions.data import download_data
 
-df = download_data('BTC-USD')
+df = download_data('AMD')
 
-px.line(
-    df,
-    x = 'Date'
-    y = 'Close'
-)
+df['MA7'] = df['Close'].rolling(7).mean()
+df['MA72'] = df['Close'].rolling(7).mean()
+
+fig = go.Figure()
