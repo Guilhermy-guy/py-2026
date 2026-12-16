@@ -4,12 +4,12 @@ from functions.data import download_data
 
 def plot_history(ticker:str) -> Figure:
 
-  df = download_data('BTC-USD')
+    df = download_data(ticker)
 
-  fig = px.line(
-      df,
-      x = 'Date',
-      y = 'Close'
-  )
+    fig = px.line(
+        df,
+        x = 'Date',
+        y = 'Close'
+    )
 
-  return fig
+    return fig
