@@ -16,8 +16,6 @@ def download_data(ticker:str) -> pd.DataFrame:
     ).reset_index()
 
     return df
-    
-
 
 
 
